@@ -1,0 +1,40 @@
+# R A Interior & Renovation Experts - robots.txt
+# Allow all search engines to crawl the website
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /src/
+Allow: /public/
+Allow: /assets/
+
+# Disallow private or admin pages (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawl delay (optional - adjust based on server capacity)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://rainteriorexperts.com/sitemap.xml
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block bad bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
